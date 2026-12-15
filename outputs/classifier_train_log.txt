@@ -1,0 +1,14 @@
+[classifier] 样本: train=3235, val=642 | crop=64x64 | 参数量: 0.173M | epochs=12
+  epoch  1/12 | train loss 1.0337 acc 0.640 | val acc 0.706 | 8.9s *
+  epoch  2/12 | train loss 0.8957 acc 0.712 | val acc 0.654 | 10.8s
+  epoch  3/12 | train loss 0.8626 acc 0.717 | val acc 0.707 | 10.5s *
+  epoch  4/12 | train loss 0.7896 acc 0.743 | val acc 0.798 | 10.2s *
+  epoch  5/12 | train loss 0.7694 acc 0.762 | val acc 0.840 | 12.1s *
+  epoch  6/12 | train loss 0.7218 acc 0.775 | val acc 0.787 | 14.9s
+  epoch  7/12 | train loss 0.7016 acc 0.786 | val acc 0.815 | 17.1s
+  epoch  8/12 | train loss 0.6674 acc 0.801 | val acc 0.861 | 14.8s *
+  epoch  9/12 | train loss 0.6385 acc 0.819 | val acc 0.850 | 18.2s
+  epoch 10/12 | train loss 0.6136 acc 0.822 | val acc 0.861 | 15.9s *
+  epoch 11/12 | train loss 0.6076 acc 0.833 | val acc 0.880 | 15.4s *
+  epoch 12/12 | train loss 0.5832 acc 0.842 | val acc 0.866 | 15.2s
+[classifier] 完成，用时 164.0s，最佳 val acc=0.8801，权重：outputs\models\classifier.pt

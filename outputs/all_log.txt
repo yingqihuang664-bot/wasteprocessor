@@ -1,0 +1,31 @@
+[1/6] 使用已有数据集：C:\Users\ccbhx\Desktop\infra\data\construction_waste
+[2/6] 使用已有定位器权重：C:\Users\ccbhx\Desktop\infra\outputs\models\detector.pt
+[2/6] 使用已有分类器权重：C:\Users\ccbhx\Desktop\infra\outputs\models\classifier.pt
+[3/6] 评估完成（3.18s）
+架构: two_stage (FCOS-Lite localizer + CropClassifier)
+评估集: test | 图像 80 张 | 目标 653 个 | 置信度阈值 0.35 | IoU 阈值 0.5
+mAP@0.5 = 0.7624 | Precision = 0.8907 | Recall = 0.6738 | F1 = 0.7672
+CPU 推理速度 ≈ 81.16 FPS（320x320）
+
+类别                AP50  Precision   Recall      F1  Support
+wood            0.6617     0.8211   0.6290  0.7123      124
+plastic         0.7879     0.8407   0.6884  0.7570      138
+cardboard       0.8171     0.9515   0.7368  0.8305      133
+gypsum          0.8381     0.9059   0.7549  0.8235      102
+brick_concrete  0.7074     0.9388   0.5897  0.7244      156
+
+操作点合计: TP=440  FP=54  FN=213
+
+[4/6] 在线演示完成：抓取 14 件，异常 7 项（0.63s）
+[5/6] 工艺仿真完成：再生骨料 30.7921 t/h，质量平衡闭合=True（0.48s）
+[6/6] 看板：C:\Users\ccbhx\Desktop\infra\outputs\dashboard.html | 报告：C:\Users\ccbhx\Desktop\infra\outputs\report.md
+
+全部完成。
+看板：C:\Users\ccbhx\Desktop\infra\outputs\dashboard.html
+报告：C:\Users\ccbhx\Desktop\infra\outputs\report.md
+{
+  "evaluate_s": 3.18,
+  "demo_s": 0.63,
+  "simulate_s": 0.48,
+  "total_s": 4.37
+}

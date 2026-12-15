@@ -1,0 +1,27 @@
+[train] 样本: train=400, val=80 | 参数量: 0.537M | 输入: 320x320 | epochs=24 batch=8
+[train] 每个 epoch 50 步，共 1200 步，设备 CPU
+  epoch   1/24 | train loss 2.6511 (cls 0.7502, reg 0.6176, ctr 0.6657, pos 1286.8) | val loss 2.3607 | lr 2.00e-03 | 47.2s *
+  epoch   2/24 | train loss 1.7869 (cls 0.3643, reg 0.4087, ctr 0.6052, pos 1286.8) | val loss 1.7756 | lr 1.99e-03 | 42.7s *
+  epoch   3/24 | train loss 1.6168 (cls 0.3037, reg 0.3587, ctr 0.5956, pos 1286.8) | val loss 1.6954 | lr 1.96e-03 | 43.5s *
+  epoch   4/24 | train loss 1.5612 (cls 0.2908, reg 0.3394, ctr 0.5916, pos 1286.8) | val loss 1.6844 | lr 1.92e-03 | 48.7s *
+  epoch   5/24 | train loss 1.5151 (cls 0.2811, reg 0.3226, ctr 0.5888, pos 1286.8) | val loss 1.6342 | lr 1.86e-03 | 47.6s *
+  epoch   6/24 | train loss 1.4987 (cls 0.2737, reg 0.3187, ctr 0.5876, pos 1286.8) | val loss 1.5523 | lr 1.78e-03 | 54.1s *
+  epoch   7/24 | train loss 1.4592 (cls 0.2676, reg 0.3029, ctr 0.5859, pos 1286.8) | val loss 1.5441 | lr 1.69e-03 | 48.7s *
+  epoch   8/24 | train loss 1.4199 (cls 0.2604, reg 0.2874, ctr 0.5848, pos 1286.8) | val loss 1.5081 | lr 1.59e-03 | 43.6s *
+  epoch   9/24 | train loss 1.3858 (cls 0.2528, reg 0.2752, ctr 0.5827, pos 1286.8) | val loss 1.5012 | lr 1.47e-03 | 42.0s *
+  epoch  10/24 | train loss 1.3607 (cls 0.2470, reg 0.2660, ctr 0.5817, pos 1286.8) | val loss 1.5146 | lr 1.35e-03 | 44.7s
+  epoch  11/24 | train loss 1.3442 (cls 0.2400, reg 0.2617, ctr 0.5807, pos 1286.8) | val loss 1.4552 | lr 1.22e-03 | 45.2s *
+  epoch  12/24 | train loss 1.3092 (cls 0.2324, reg 0.2488, ctr 0.5792, pos 1286.8) | val loss 1.4194 | lr 1.09e-03 | 44.0s *
+  epoch  13/24 | train loss 1.2975 (cls 0.2280, reg 0.2454, ctr 0.5788, pos 1286.8) | val loss 1.4610 | lr 9.53e-04 | 40.5s
+  epoch  14/24 | train loss 1.2766 (cls 0.2249, reg 0.2369, ctr 0.5777, pos 1286.8) | val loss 1.4819 | lr 8.21e-04 | 40.3s
+  epoch  15/24 | train loss 1.2534 (cls 0.2192, reg 0.2287, ctr 0.5768, pos 1286.8) | val loss 1.4196 | lr 6.92e-04 | 41.7s
+  epoch  16/24 | train loss 1.2277 (cls 0.2137, reg 0.2192, ctr 0.5755, pos 1286.8) | val loss 1.4264 | lr 5.69e-04 | 42.1s
+  epoch  17/24 | train loss 1.2108 (cls 0.2091, reg 0.2134, ctr 0.5748, pos 1286.8) | val loss 1.3897 | lr 4.55e-04 | 48.1s *
+  epoch  18/24 | train loss 1.1827 (cls 0.2028, reg 0.2032, ctr 0.5735, pos 1286.8) | val loss 1.3890 | lr 3.51e-04 | 45.6s *
+  epoch  19/24 | train loss 1.1673 (cls 0.1988, reg 0.1977, ctr 0.5730, pos 1286.8) | val loss 1.3930 | lr 2.60e-04 | 54.5s
+  epoch  20/24 | train loss 1.1503 (cls 0.1951, reg 0.1915, ctr 0.5722, pos 1286.8) | val loss 1.3895 | lr 1.83e-04 | 67.0s
+  epoch  21/24 | train loss 1.1322 (cls 0.1905, reg 0.1851, ctr 0.5714, pos 1286.8) | val loss 1.3822 | lr 1.21e-04 | 74.4s *
+  epoch  22/24 | train loss 1.1218 (cls 0.1895, reg 0.1806, ctr 0.5711, pos 1286.8) | val loss 1.3753 | lr 7.63e-05 | 119.0s *
+  epoch  23/24 | train loss 1.1188 (cls 0.1890, reg 0.1794, ctr 0.5711, pos 1286.8) | val loss 1.3777 | lr 4.91e-05 | 94.9s
+  epoch  24/24 | train loss 1.1127 (cls 0.1882, reg 0.1769, ctr 0.5707, pos 1286.8) | val loss 1.3819 | lr 4.00e-05 | 46.0s
+[train] 完成，用时 1266.5s，最佳 val loss=1.3753，权重：outputs\models\detector.pt

@@ -1,0 +1,11 @@
+{
+  "timings": {
+    "evaluate_s": 2.99,
+    "demo_s": 0.6,
+    "simulate_s": 0.42,
+    "total_s": 4.08
+  },
+  "checkpoint": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\models\\detector.pt",
+  "dashboard": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\dashboard.html",
+  "report": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\report.md"
+}

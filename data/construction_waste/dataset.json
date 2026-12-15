@@ -1,0 +1,99 @@
+{
+  "info": {
+    "description": "Synthetic construction-waste conveyor scenes (5 classes)",
+    "image_size": 448,
+    "seed": 42,
+    "generator": "waste_sorting.data.synthetic",
+    "note": "程序化合成数据集，用于演示与联调；接入真实产线请替换为真实标注数据。"
+  },
+  "classes": [
+    {
+      "id": 0,
+      "name": "wood",
+      "zh": "木材"
+    },
+    {
+      "id": 1,
+      "name": "plastic",
+      "zh": "塑料"
+    },
+    {
+      "id": 2,
+      "name": "cardboard",
+      "zh": "纸板"
+    },
+    {
+      "id": 3,
+      "name": "gypsum",
+      "zh": "石膏板"
+    },
+    {
+      "id": 4,
+      "name": "brick_concrete",
+      "zh": "砖砼"
+    }
+  ],
+  "splits": {
+    "train": {
+      "num_images": 400,
+      "num_objects": 3235,
+      "classes": {
+        "wood": 651,
+        "plastic": 653,
+        "cardboard": 572,
+        "gypsum": 581,
+        "brick_concrete": 778
+      }
+    },
+    "val": {
+      "num_images": 80,
+      "num_objects": 642,
+      "classes": {
+        "wood": 131,
+        "plastic": 119,
+        "cardboard": 101,
+        "gypsum": 118,
+        "brick_concrete": 173
+      }
+    },
+    "test": {
+      "num_images": 80,
+      "num_objects": 653,
+      "classes": {
+        "wood": 124,
+        "plastic": 138,
+        "cardboard": 133,
+        "gypsum": 102,
+        "brick_concrete": 156
+      }
+    }
+  },
+  "counts": {
+    "train": 400,
+    "val": 80,
+    "test": 80
+  },
+  "annotations_per_class": {
+    "train": {
+      "wood": 651,
+      "plastic": 653,
+      "cardboard": 572,
+      "gypsum": 581,
+      "brick_concrete": 778
+    },
+    "val": {
+      "wood": 131,
+      "plastic": 119,
+      "cardboard": 101,
+      "gypsum": 118,
+      "brick_concrete": 173
+    },
+    "test": {
+      "wood": 124,
+      "plastic": 138,
+      "cardboard": 133,
+      "gypsum": 102,
+      "brick_concrete": 156
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "config": {
+    "feed_tph": 50.0,
+    "composition": {
+      "wood": 0.08,
+      "plastic": 0.07,
+      "cardboard": 0.05,
+      "gypsum": 0.05,
+      "brick_concrete": 0.72,
+      "ferrous": 0.03
+    },
+    "size_distribution": {
+      "wood": [
+        0.12,
+        0.28,
+        0.45,
+        0.15
+      ],
+      "plastic": [
+        0.04,
+        0.2,
+        0.56,
+        0.2
+      ],
+      "cardboard": [
+        0.05,
+        0.15,
+        0.55,
+        0.25
+      ],
+      "gypsum": [
+        0.08,
+        0.22,
+        0.45,
+        0.25
+      ],
+      "brick_concrete": [
+        0.22,
+        0.28,
+        0.32,
+        0.18
+      ],
+      "ferrous": [
+        0.1,
+        0.25,
+        0.45,
+        0.2
+      ]
+    },
+    "primary_aperture_mm": 450.0,
+    "secondary_aperture_mm": 60.0,
+    "crush_primary_dust": 0.01,
+    "primary_crushed_fines_share": 0.25,
+    "magnet_efficiency": 0.95,
+    "air_light_recovery": {
+      "wood": 0.78,
+      "plastic": 0.62,
+      "cardboard": 0.82,
+      "gypsum": 0.04,
+      "brick_concrete": 0.005,
+      "ferrous": 0.0
+    },
+    "crusher_dust": 0.02,
+    "robot_capacity_picks_per_hour": 2400.0,
+    "robot_recall": {
+      "wood": 0.629,
+      "plastic": 0.6884,
+      "cardboard": 0.7368,
+      "gypsum": 0.7549
+    },
+    "robot_recall_fallback": 0.85,
+    "prices": {
+      "aggregate": 55.0,
+      "fines": 25.0,
+      "rdf": 260.0,
+      "metal": 2000.0,
+      "wood": 300.0,
+      "plastic": 1600.0,
+      "cardboard": 500.0,
+      "gypsum": -40.0,
+      "landfill": -80.0
+    }
+  },
+  "products": {
+    "recycled_aggregate": {
+      "name": "再生骨料（0–40 mm）",
+      "tph": 30.7921,
+      "composition_tph": {
+        "wood": 0.8721,
+        "plastic": 0.9824,
+        "cardboard": 0.3556,
+        "gypsum": 1.3302,
+        "brick_concrete": 26.8457,
+        "ferrous": 0.406
+      },
+      "composition_pct": {
+        "wood": 2.832,
+        "plastic": 3.19,
+        "cardboard": 1.155,
+        "gypsum": 4.32,
+        "brick_concrete": 87.184,
+        "ferrous": 1.319
+      },
+      "share_of_feed_pct": 61.584,
+      "price_cny_per_t": 55.0,
+      "revenue_cny_per_h": 1693.57
+    },
+    "fines_product": {
+      "name": "细骨料 / 粉料（<60 mm）",
+      "tph": 11.2409,
+      "composition_tph": {
+        "wood": 0.7188,
+        "plastic": 0.7347,
+        "cardboard": 0.6559,
+        "gypsum": 0.6745,
+        "brick_concrete": 8.4402,
+        "ferrous": 0.0169
+      },
+      "composition_pct": {
+        "wood": 6.394,
+        "plastic": 6.535,
+        "cardboard": 5.835,
+        "gypsum": 6.0,
+        "brick_concrete": 75.084,
+        "ferrous": 0.15
+      },
+      "share_of_feed_pct": 22.482,
+      "price_cny_per_t": 25.0,
+      "revenue_cny_per_h": 281.02
+    },
+    "light_fraction": {
+      "name": "风选轻质物（RDF 原料）",
+      "tph": 4.3032,
+      "composition_tph": {
+        "wood": 1.682,
+        "plastic": 1.2796,
+        "cardboard": 1.2036,
+        "gypsum": 0.0509,
+        "brick_concrete": 0.087,
+        "ferrous": 0.0
+      },
+      "composition_pct": {
+        "wood": 39.087,
+        "plastic": 29.737,
+        "cardboard": 27.97,
+        "gypsum": 1.184,
+        "brick_concrete": 2.022,
+        "ferrous": 0.0
+      },
+      "share_of_feed_pct": 8.606,
+      "price_cny_per_t": 260.0,
+      "revenue_cny_per_h": 1118.83
+    },
+    "plastic_bin": {
+      "name": "塑料回收料",
+      "tph": 0.4819,
+      "composition_tph": {
+        "wood": 0.0,
+        "plastic": 0.4819,
+        "cardboard": 0.0,
+        "gypsum": 0.0,
+        "brick_concrete": 0.0,
+        "ferrous": 0.0
+      },
+      "composition_pct": {
+        "wood": 0.0,
+        "plastic": 100.0,
+        "cardboard": 0.0,
+        "gypsum": 0.0,
+        "brick_concrete": 0.0,
+        "ferrous": 0.0
+      },
+      "share_of_feed_pct": 0.964,
+      "price_cny_per_t": 1600.0,
+      "revenue_cny_per_h": 771.01
+    },
+    "wood_bin": {
+      "name": "木料",
+      "tph": 0.7045,
+      "composition_tph": {
+        "wood": 0.7045,
+        "plastic": 0.0,
+        "cardboard": 0.0,
+        "gypsum": 0.0,
+        "brick_concrete": 0.0,
+        "ferrous": 0.0
+      },
+      "composition_pct": {
+        "wood": 100.0,
+        "plastic": 0.0,
+        "cardboard": 0.0,
+        "gypsum": 0.0,
+        "brick_concrete": 0.0,
+        "ferrous": 0.0
+      },
+      "share_of_feed_pct": 1.409,
+      "price_cny_per_t": 300.0,
+      "revenue_cny_per_h": 211.34
+    },
+    "cardboard_bin": {
+      "name": "纸板",
+      "tph": 0.2763,
+      "composition_tph": {
+        "wood": 0.0,
+        "plastic": 0.0,
+        "cardboard": 0.2763,
+        "gypsum": 0.0,
+        "brick_concrete": 0.0,
+        "ferrous": 0.0
+      },
+      "composition_pct": {
+        "wood": 0.0,
+        "plastic": 0.0,
+        "cardboard": 100.0,
+        "gypsum": 0.0,
+        "brick_concrete": 0.0,
+        "ferrous": 0.0
+      },
+      "share_of_feed_pct": 0.553,
+      "price_cny_per_t": 500.0,
+      "revenue_cny_per_h": 138.15
+    },
+    "gypsum_bin": {
+      "name": "石膏板",
+      "tph": 0.4152,
+      "composition_tph": {
+        "wood": 0.0,
+        "plastic": 0.0,
+        "cardboard": 0.0,
+        "gypsum": 0.4152,
+        "brick_concrete": 0.0,
+        "ferrous": 0.0
+      },
+      "composition_pct": {
+        "wood": 0.0,
+        "plastic": 0.0,
+        "cardboard": 0.0,
+        "gypsum": 100.0,
+        "brick_concrete": 0.0,
+        "ferrous": 0.0
+      },
+      "share_of_feed_pct": 0.83,
+      "price_cny_per_t": -40.0,
+      "revenue_cny_per_h": -16.61
+    },
+    "recovered_metal": {
+      "name": "废金属",
+      "tph": 1.0673,
+      "composition_tph": {
+        "wood": 0.0,
+        "plastic": 0.0,
+        "cardboard": 0.0,
+        "gypsum": 0.0,
+        "brick_concrete": 0.0,
+        "ferrous": 1.0673
+      },
+      "composition_pct": {
+        "wood": 0.0,
+        "plastic": 0.0,
+        "cardboard": 0.0,
+        "gypsum": 0.0,
+        "brick_concrete": 0.0,
+        "ferrous": 100.0
+      },
+      "share_of_feed_pct": 2.135,
+      "price_cny_per_t": 2000.0,
+      "revenue_cny_per_h": 2134.65
+    },
+    "dust_loss": {
+      "name": "粉尘损失（进入除尘系统）",
+      "tph": 0.7186,
+      "composition_tph": {
+        "dust": 0.7186
+      },
+      "composition_pct": {
+        "dust": 100.0
+      },
+      "share_of_feed_pct": 1.437,
+      "price_cny_per_t": 0.0,
+      "revenue_cny_per_h": 0.0
+    }
+  },
+  "equipment": {
+    "primary_screen": {
+      "name": "一级振动筛（450 mm 筛孔）",
+      "feed_tph": 50.0,
+      "oversize_tph": 9.015,
+      "middles_tph": 13.2,
+      "undersize_tph": 27.785,
+      "load_pct": 100.0
+    },
+    "primary_crusher": {
+      "name": "颚式粗碎机（>450 mm）",
+      "feed_tph": 9.015,
+      "product_tph": 8.9248,
+      "dust_tph": 0.0902
+    },
+    "secondary_screen": {
+      "name": "二级振动筛（60 mm 筛孔）",
+      "feed_tph": 36.7099,
+      "oversize_tph": 25.1486,
+      "undersize_tph": 11.5612
+    },
+    "magnet_1": {
+      "name": "二级筛上磁选机",
+      "feed_tph": 25.1486,
+      "recovered_tph": 0.7471,
+      "remaining_ferrous_tph": 0.0393
+    },
+    "air_separator": {
+      "name": "风选机（60–250 mm 线）",
+      "feed_tph": 24.4016,
+      "light_tph": 4.3032,
+      "heavy_tph": 20.0984
+    },
+    "robot": {
+      "name": "智能分选机器人（视觉 + 并联机械手）",
+      "feed_tph": 13.2,
+      "target_items_per_hour": {
+        "plastic": 708,
+        "wood": 719,
+        "cardboard": 739,
+        "gypsum": 648
+      },
+      "recall_used": {
+        "plastic": 0.6884,
+        "wood": 0.629,
+        "cardboard": 0.7368,
+        "gypsum": 0.7549
+      },
+      "picks_by_class_per_hour": {
+        "plastic": 487,
+        "wood": 452,
+        "cardboard": 545,
+        "gypsum": 489
+      },
+      "picks_total_per_hour": 1973,
+      "capacity_picks_per_hour": 2400.0,
+      "utilization_pct": 82.22,
+      "picked_mass_tph": 1.8779,
+      "residual_tph": 11.3221,
+      "residual_after_crusher_tph": 11.0957
+    },
+    "crusher_1": {
+      "name": "骨料细碎机（风选重质物）",
+      "feed_tph": 20.0984,
+      "product_tph": 19.6964,
+      "dust_tph": 0.402
+    },
+    "crusher_2": {
+      "name": "骨料细碎机（机器人残余料）",
+      "feed_tph": 11.3221,
+      "product_tph": 11.0957,
+      "dust_tph": 0.2264
+    }
+  },
+  "streams": {
+    "feed": {
+      "tph": 50.0,
+      "composition_tph": {
+        "wood": 4.0,
+        "plastic": 3.5,
+        "cardboard": 2.5,
+        "gypsum": 2.5,
+        "brick_concrete": 36.0,
+        "ferrous": 1.5
+      }
+    },
+    "primary_oversize": {
+      "tph": 9.015,
+      "composition_tph": {
+        "wood": 0.48,
+        "plastic": 0.14,
+        "cardboard": 0.125,
+        "gypsum": 0.2,
+        "brick_concrete": 7.92,
+        "ferrous": 0.15
+      }
+    },
+    "robot_feed": {
+      "tph": 13.2,
+      "composition_tph": {
+        "wood": 1.12,
+        "plastic": 0.7,
+        "cardboard": 0.375,
+        "gypsum": 0.55,
+        "brick_concrete": 10.08,
+        "ferrous": 0.375
+      }
+    },
+    "secondary_oversize": {
+      "tph": 25.1486,
+      "composition_tph": {
+        "wood": 2.1564,
+        "plastic": 2.064,
+        "cardboard": 1.4678,
+        "gypsum": 1.2735,
+        "brick_concrete": 17.4006,
+        "ferrous": 0.7864
+      }
+    },
+    "secondary_undersize": {
+      "tph": 11.5612,
+      "composition_tph": {
+        "wood": 0.7188,
+        "plastic": 0.7347,
+        "cardboard": 0.6559,
+        "gypsum": 0.6745,
+        "brick_concrete": 8.4402,
+        "ferrous": 0.3371
+      }
+    },
+    "air_light": {
+      "tph": 4.3032,
+      "composition_tph": {
+        "wood": 1.682,
+        "plastic": 1.2796,
+        "cardboard": 1.2036,
+        "gypsum": 0.0509,
+        "brick_concrete": 0.087,
+        "ferrous": 0.0
+      }
+    },
+    "air_heavy": {
+      "tph": 20.0984,
+      "composition_tph": {
+        "wood": 0.4744,
+        "plastic": 0.7843,
+        "cardboard": 0.2642,
+        "gypsum": 1.2226,
+        "brick_concrete": 17.3136,
+        "ferrous": 0.0393
+      }
+    }
+  },
+  "recovery": {
+    "wood": {
+      "feed_tph": 4.0,
+      "to_product_tph": 2.3865,
+      "rate_pct": 59.662,
+      "destination": "进入回收料/RDF"
+    },
+    "plastic": {
+      "feed_tph": 3.5,
+      "to_product_tph": 1.7615,
+      "rate_pct": 50.329,
+      "destination": "进入回收料/RDF"
+    },
+    "cardboard": {
+      "feed_tph": 2.5,
+      "to_product_tph": 1.4799,
+      "rate_pct": 59.196,
+      "destination": "进入回收料/RDF"
+    },
+    "gypsum": {
+      "feed_tph": 2.5,
+      "to_product_tph": 0.4152,
+      "rate_pct": 16.608,
+      "destination": "机器人分选出石膏"
+    },
+    "brick_concrete": {
+      "feed_tph": 36.0,
+      "to_product_tph": 35.2859,
+      "rate_pct": 98.016,
+      "destination": "进入再生骨料/细骨料"
+    },
+    "ferrous": {
+      "feed_tph": 1.5,
+      "to_product_tph": 1.0673,
+      "rate_pct": 71.155,
+      "destination": "磁选回收"
+    }
+  },
+  "kpis": {
+    "feed_tph": 50.0,
+    "aggregate_tph": 30.7921,
+    "aggregate_share_pct": 61.584,
+    "aggregate_brick_concrete_pct": 87.184,
+    "aggregate_combustible_impurity_pct": 7.178,
+    "aggregate_gypsum_pct": 4.32,
+    "aggregate_ferrous_pct": 1.319,
+    "light_fraction_tph": 4.3032,
+    "rdf_combustible_purity_pct": 96.794,
+    "rdf_inert_impurity_pct": 3.206,
+    "metal_recovery_pct": 71.155,
+    "gypsum_removed_from_aggregate_pct": 46.791,
+    "robot_picks_per_hour": 1973,
+    "robot_capacity_utilization_pct": 82.22,
+    "robot_picked_mass_tph": 1.8779,
+    "robot_residual_tph": 11.0957,
+    "revenue_cny_per_h": 6331.96,
+    "revenue_cny_per_t": 126.64
+  },
+  "revenue_by_product_cny_per_h": {
+    "recycled_aggregate": 1693.57,
+    "fines_product": 281.02,
+    "light_fraction": 1118.83,
+    "plastic_bin": 771.01,
+    "wood_bin": 211.34,
+    "cardboard_bin": 138.15,
+    "gypsum_bin": -16.61,
+    "recovered_metal": 2134.65
+  },
+  "balance": {
+    "feed_tph": 50.0,
+    "products_tph": 50.0,
+    "error_tph": 2.8e-07,
+    "error_pct": 1e-06,
+    "closed": true
+  },
+  "robot_recall_used": {
+    "plastic": 0.6884,
+    "wood": 0.629,
+    "cardboard": 0.7368,
+    "gypsum": 0.7549
+  },
+  "inputs": {
+    "vision_metrics": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\metrics\\vision_test.json",
+    "robot_recall_source": "vision_metrics"
+  }
+}

@@ -1,0 +1,27 @@
+test_material_mass_positive (test_system.TestConfigAndUnits.test_material_mass_positive) ... ok
+test_plant_config_validation (test_system.TestConfigAndUnits.test_plant_config_validation) ... ok
+test_forward_classify_and_reclassify (test_system.TestCropClassifier.test_forward_classify_and_reclassify) ... ok
+test_train_classifier_smoke (test_system.TestCropClassifier.test_train_classifier_smoke) ... [classifier] 样本: train=66, val=40 | crop=48x48 | 参数量: 0.077M | epochs=1
+  epoch  1/1 | train loss 1.5672 acc 0.242 | val acc 0.175 | 0.2s *
+ok
+test_generate_dataset_structure_and_loader (test_system.TestDataset.test_generate_dataset_structure_and_loader) ... ok
+test_import_yolo_split (test_system.TestDataset.test_import_yolo_split) ... ok
+test_scene_and_annotations (test_system.TestDataset.test_scene_and_annotations) ... ok
+test_analyze_and_overlap_flags (test_system.TestGrasp.test_analyze_and_overlap_flags) ... ok
+test_grasp_on_simple_shape (test_system.TestGrasp.test_grasp_on_simple_shape) ... ok
+test_mass_balance_and_routing (test_system.TestPlantSimulation.test_mass_balance_and_routing) ... ok
+test_robot_capacity_and_recall_effect (test_system.TestPlantSimulation.test_robot_capacity_and_recall_effect) ... ok
+test_screening_fractions (test_system.TestPlantSimulation.test_screening_fractions) ... ok
+test_blocking_low_confidence (test_system.TestRobotScheduler.test_blocking_low_confidence) ... ok
+test_priority_capacity_and_order (test_system.TestRobotScheduler.test_priority_capacity_and_order) ... ok
+test_eval_boxes_scaled_to_original_coordinates (test_system.TestVisionModel.test_eval_boxes_scaled_to_original_coordinates) ... ok
+test_forward_decode_loss_backward (test_system.TestVisionModel.test_forward_decode_loss_backward) ... ok
+test_nms_and_giou (test_system.TestVisionModel.test_nms_and_giou) ... ok
+test_save_and_load_checkpoint (test_system.TestVisionModel.test_save_and_load_checkpoint) ... ok
+test_health_simulate_and_predict (test_system.TestWebAPI.test_health_simulate_and_predict) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 10.209s
+
+OK
+[classifier] 完成，用时 0.3s，最佳 val acc=0.1750，权重：C:\Users\ccbhx\AppData\Local\Temp\tmp907nkucq\classifier.pt

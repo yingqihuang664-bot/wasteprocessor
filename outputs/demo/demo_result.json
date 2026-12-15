@@ -1,0 +1,1376 @@
+{
+  "checkpoint": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\models\\detector.pt",
+  "data_dir": "C:\\Users\\ccbhx\\Desktop\\infra\\data\\construction_waste",
+  "split": "test",
+  "conf_thresh": 0.35,
+  "architecture": "two_stage (FCOS-Lite localizer + CropClassifier)",
+  "capacity_picks_per_hour": 2400.0,
+  "horizon_seconds": 8.0,
+  "num_images": 6,
+  "total_detections": 29,
+  "total_picks": 14,
+  "total_blocked": 7,
+  "items": [
+    {
+      "index": 1,
+      "image_id": 1,
+      "file_name": "images/test/test_00000.jpg",
+      "annotated_file": "demo_01_test_00000.jpg",
+      "annotated_path": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\demo\\demo_01_test_00000.jpg",
+      "title": "#1 test_00000：抓取 2 件，异常 0 项",
+      "detections": [
+        {
+          "class": "wood",
+          "class_zh": "木材",
+          "score": 0.5503,
+          "box": [
+            86.7,
+            28.9,
+            126.5,
+            120.5
+          ],
+          "grasp": [
+            109.0,
+            56.0
+          ],
+          "foreground_area": 2339.0,
+          "coverage": 0.6426,
+          "mass_kg": 0.503,
+          "value_cny": 150.76,
+          "robot_target": true,
+          "priority": 2,
+          "bin": "木料仓",
+          "flags": []
+        },
+        {
+          "class": "brick_concrete",
+          "class_zh": "砖砼",
+          "score": 0.5218,
+          "box": [
+            83.2,
+            131.7,
+            179.8,
+            244.5
+          ],
+          "grasp": [
+            131.0,
+            188.0
+          ],
+          "foreground_area": 6991.0,
+          "coverage": 0.6435,
+          "mass_kg": 7.783,
+          "value_cny": 0.0,
+          "robot_target": false,
+          "priority": 99,
+          "bin": "残余料（去骨料线）",
+          "flags": []
+        },
+        {
+          "class": "gypsum",
+          "class_zh": "石膏板",
+          "score": 0.4716,
+          "box": [
+            324.8,
+            50.4,
+            412.5,
+            160.1
+          ],
+          "grasp": [
+            371.0,
+            93.0
+          ],
+          "foreground_area": 4994.0,
+          "coverage": 0.5159,
+          "mass_kg": 0.585,
+          "value_cny": -23.41,
+          "robot_target": true,
+          "priority": 4,
+          "bin": "石膏仓",
+          "flags": []
+        },
+        {
+          "class": "brick_concrete",
+          "class_zh": "砖砼",
+          "score": 0.3573,
+          "box": [
+            93.8,
+            216.3,
+            227.5,
+            359.3
+          ],
+          "grasp": [
+            163.0,
+            287.0
+          ],
+          "foreground_area": 15612.0,
+          "coverage": 0.8209,
+          "mass_kg": 17.381,
+          "value_cny": 0.0,
+          "robot_target": false,
+          "priority": 99,
+          "bin": "残余料（去骨料线）",
+          "flags": [
+            "低置信度"
+          ]
+        }
+      ],
+      "schedule": {
+        "picks": [
+          {
+            "pick_id": 1,
+            "execute_at_s": 1.5,
+            "class": "gypsum",
+            "class_zh": "石膏板",
+            "bin": "石膏仓",
+            "grasp": [
+              371.0,
+              93.0
+            ],
+            "box": [
+              324.8,
+              50.4,
+              412.5,
+              160.1
+            ],
+            "score": 0.4716,
+            "mass_kg": 0.585,
+            "value_cny": -23.41,
+            "priority": 4
+          },
+          {
+            "pick_id": 2,
+            "execute_at_s": 3.0,
+            "class": "wood",
+            "class_zh": "木材",
+            "bin": "木料仓",
+            "grasp": [
+              109.0,
+              56.0
+            ],
+            "box": [
+              86.7,
+              28.9,
+              126.5,
+              120.5
+            ],
+            "score": 0.5503,
+            "mass_kg": 0.503,
+            "value_cny": 150.76,
+            "priority": 2
+          }
+        ],
+        "residual": [
+          {
+            "class": "brick_concrete",
+            "reason": "非机器人目标，随皮带进入后端骨料线",
+            "box": [
+              83.2,
+              131.7,
+              179.8,
+              244.5
+            ],
+            "mass_kg": 7.783
+          },
+          {
+            "class": "brick_concrete",
+            "reason": "非机器人目标，随皮带进入后端骨料线",
+            "box": [
+              93.8,
+              216.3,
+              227.5,
+              359.3
+            ],
+            "mass_kg": 17.381
+          }
+        ],
+        "blocked": [],
+        "unpicked": [],
+        "summary": {
+          "capacity_picks_per_hour": 2400.0,
+          "cycle_time_s": 1.5,
+          "horizon_seconds": 8.0,
+          "max_picks": 5,
+          "num_candidates": 2,
+          "num_picks": 2,
+          "num_blocked": 0,
+          "num_unpicked": 0,
+          "num_residual": 2,
+          "utilization": 0.4,
+          "picked_mass_kg": 1.088,
+          "picked_value_cny": 127.35
+        }
+      }
+    },
+    {
+      "index": 2,
+      "image_id": 14,
+      "file_name": "images/test/test_00013.jpg",
+      "annotated_file": "demo_02_test_00013.jpg",
+      "annotated_path": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\demo\\demo_02_test_00013.jpg",
+      "title": "#2 test_00013：抓取 2 件，异常 3 项",
+      "detections": [
+        {
+          "class": "plastic",
+          "class_zh": "塑料",
+          "score": 0.5998,
+          "box": [
+            318.2,
+            90.1,
+            359.2,
+            173.0
+          ],
+          "grasp": [
+            338.0,
+            125.0
+          ],
+          "foreground_area": 2150.0,
+          "coverage": 0.6318,
+          "mass_kg": 0.472,
+          "value_cny": 755.86,
+          "robot_target": true,
+          "priority": 1,
+          "bin": "塑料仓",
+          "flags": []
+        },
+        {
+          "class": "cardboard",
+          "class_zh": "纸板",
+          "score": 0.5909,
+          "box": [
+            150.6,
+            72.7,
+            320.8,
+            205.8
+          ],
+          "grasp": [
+            247.0,
+            151.0
+          ],
+          "foreground_area": 15181.0,
+          "coverage": 0.6714,
+          "mass_kg": 1.001,
+          "value_cny": 500.35,
+          "robot_target": true,
+          "priority": 3,
+          "bin": "纸板仓",
+          "flags": [
+            "超大件"
+          ]
+        },
+        {
+          "class": "cardboard",
+          "class_zh": "纸板",
+          "score": 0.5843,
+          "box": [
+            264.3,
+            239.7,
+            374.9,
+            379.4
+          ],
+          "grasp": [
+            327.0,
+            285.0
+          ],
+          "foreground_area": 10104.0,
+          "coverage": 0.6549,
+          "mass_kg": 0.666,
+          "value_cny": 333.02,
+          "robot_target": true,
+          "priority": 3,
+          "bin": "纸板仓",
+          "flags": []
+        },
+        {
+          "class": "wood",
+          "class_zh": "木材",
+          "score": 0.4476,
+          "box": [
+            376.4,
+            100.8,
+            435.4,
+            225.3
+          ],
+          "grasp": [
+            405.0,
+            145.0
+          ],
+          "foreground_area": 4905.0,
+          "coverage": 0.6704,
+          "mass_kg": 1.054,
+          "value_cny": 316.14,
+          "robot_target": true,
+          "priority": 2,
+          "bin": "木料仓",
+          "flags": [
+            "低置信度"
+          ]
+        },
+        {
+          "class": "plastic",
+          "class_zh": "塑料",
+          "score": 0.4314,
+          "box": [
+            143.7,
+            130.3,
+            182.6,
+            202.4
+          ],
+          "grasp": [
+            165.0,
+            156.0
+          ],
+          "foreground_area": 2029.0,
+          "coverage": 0.7226,
+          "mass_kg": 0.446,
+          "value_cny": 713.32,
+          "robot_target": true,
+          "priority": 1,
+          "bin": "塑料仓",
+          "flags": [
+            "低置信度"
+          ]
+        }
+      ],
+      "schedule": {
+        "picks": [
+          {
+            "pick_id": 1,
+            "execute_at_s": 1.5,
+            "class": "cardboard",
+            "class_zh": "纸板",
+            "bin": "纸板仓",
+            "grasp": [
+              327.0,
+              285.0
+            ],
+            "box": [
+              264.3,
+              239.7,
+              374.9,
+              379.4
+            ],
+            "score": 0.5843,
+            "mass_kg": 0.666,
+            "value_cny": 333.02,
+            "priority": 3
+          },
+          {
+            "pick_id": 2,
+            "execute_at_s": 3.0,
+            "class": "plastic",
+            "class_zh": "塑料",
+            "bin": "塑料仓",
+            "grasp": [
+              338.0,
+              125.0
+            ],
+            "box": [
+              318.2,
+              90.1,
+              359.2,
+              173.0
+            ],
+            "score": 0.5998,
+            "mass_kg": 0.472,
+            "value_cny": 755.86,
+            "priority": 1
+          }
+        ],
+        "residual": [],
+        "blocked": [
+          {
+            "class": "cardboard",
+            "reason": "异常目标不直接抓取：超大件",
+            "flags": [
+              "超大件"
+            ],
+            "box": [
+              150.6,
+              72.7,
+              320.8,
+              205.8
+            ]
+          },
+          {
+            "class": "wood",
+            "reason": "异常目标不直接抓取：低置信度",
+            "flags": [
+              "低置信度"
+            ],
+            "box": [
+              376.4,
+              100.8,
+              435.4,
+              225.3
+            ]
+          },
+          {
+            "class": "plastic",
+            "reason": "异常目标不直接抓取：低置信度",
+            "flags": [
+              "低置信度"
+            ],
+            "box": [
+              143.7,
+              130.3,
+              182.6,
+              202.4
+            ]
+          }
+        ],
+        "unpicked": [],
+        "summary": {
+          "capacity_picks_per_hour": 2400.0,
+          "cycle_time_s": 1.5,
+          "horizon_seconds": 8.0,
+          "max_picks": 5,
+          "num_candidates": 2,
+          "num_picks": 2,
+          "num_blocked": 3,
+          "num_unpicked": 0,
+          "num_residual": 0,
+          "utilization": 0.4,
+          "picked_mass_kg": 1.138,
+          "picked_value_cny": 1088.88
+        }
+      }
+    },
+    {
+      "index": 3,
+      "image_id": 27,
+      "file_name": "images/test/test_00026.jpg",
+      "annotated_file": "demo_03_test_00026.jpg",
+      "annotated_path": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\demo\\demo_03_test_00026.jpg",
+      "title": "#3 test_00026：抓取 2 件，异常 1 项",
+      "detections": [
+        {
+          "class": "brick_concrete",
+          "class_zh": "砖砼",
+          "score": 0.5638,
+          "box": [
+            194.1,
+            171.3,
+            336.5,
+            303.2
+          ],
+          "grasp": [
+            261.0,
+            226.0
+          ],
+          "foreground_area": 11686.0,
+          "coverage": 0.6235,
+          "mass_kg": 13.01,
+          "value_cny": 0.0,
+          "robot_target": false,
+          "priority": 99,
+          "bin": "残余料（去骨料线）",
+          "flags": []
+        },
+        {
+          "class": "wood",
+          "class_zh": "木材",
+          "score": 0.5288,
+          "box": [
+            155.5,
+            168.7,
+            249.2,
+            231.2
+          ],
+          "grasp": [
+            226.0,
+            203.0
+          ],
+          "foreground_area": 2898.0,
+          "coverage": 0.4973,
+          "mass_kg": 0.623,
+          "value_cny": 186.79,
+          "robot_target": true,
+          "priority": 2,
+          "bin": "木料仓",
+          "flags": []
+        },
+        {
+          "class": "plastic",
+          "class_zh": "塑料",
+          "score": 0.4833,
+          "box": [
+            32.7,
+            243.1,
+            130.9,
+            393.1
+          ],
+          "grasp": [
+            73.0,
+            302.0
+          ],
+          "foreground_area": 8438.0,
+          "coverage": 0.574,
+          "mass_kg": 1.854,
+          "value_cny": 2966.48,
+          "robot_target": true,
+          "priority": 1,
+          "bin": "塑料仓",
+          "flags": []
+        },
+        {
+          "class": "wood",
+          "class_zh": "木材",
+          "score": 0.3816,
+          "box": [
+            103.1,
+            265.3,
+            222.7,
+            356.7
+          ],
+          "grasp": [
+            155.0,
+            314.0
+          ],
+          "foreground_area": 4773.0,
+          "coverage": 0.4323,
+          "mass_kg": 1.025,
+          "value_cny": 307.63,
+          "robot_target": true,
+          "priority": 2,
+          "bin": "木料仓",
+          "flags": [
+            "低置信度"
+          ]
+        }
+      ],
+      "schedule": {
+        "picks": [
+          {
+            "pick_id": 1,
+            "execute_at_s": 1.5,
+            "class": "wood",
+            "class_zh": "木材",
+            "bin": "木料仓",
+            "grasp": [
+              226.0,
+              203.0
+            ],
+            "box": [
+              155.5,
+              168.7,
+              249.2,
+              231.2
+            ],
+            "score": 0.5288,
+            "mass_kg": 0.623,
+            "value_cny": 186.79,
+            "priority": 2
+          },
+          {
+            "pick_id": 2,
+            "execute_at_s": 3.0,
+            "class": "plastic",
+            "class_zh": "塑料",
+            "bin": "塑料仓",
+            "grasp": [
+              73.0,
+              302.0
+            ],
+            "box": [
+              32.7,
+              243.1,
+              130.9,
+              393.1
+            ],
+            "score": 0.4833,
+            "mass_kg": 1.854,
+            "value_cny": 2966.48,
+            "priority": 1
+          }
+        ],
+        "residual": [
+          {
+            "class": "brick_concrete",
+            "reason": "非机器人目标，随皮带进入后端骨料线",
+            "box": [
+              194.1,
+              171.3,
+              336.5,
+              303.2
+            ],
+            "mass_kg": 13.01
+          }
+        ],
+        "blocked": [
+          {
+            "class": "wood",
+            "reason": "异常目标不直接抓取：低置信度",
+            "flags": [
+              "低置信度"
+            ],
+            "box": [
+              103.1,
+              265.3,
+              222.7,
+              356.7
+            ]
+          }
+        ],
+        "unpicked": [],
+        "summary": {
+          "capacity_picks_per_hour": 2400.0,
+          "cycle_time_s": 1.5,
+          "horizon_seconds": 8.0,
+          "max_picks": 5,
+          "num_candidates": 2,
+          "num_picks": 2,
+          "num_blocked": 1,
+          "num_unpicked": 0,
+          "num_residual": 1,
+          "utilization": 0.4,
+          "picked_mass_kg": 2.477,
+          "picked_value_cny": 3153.27
+        }
+      }
+    },
+    {
+      "index": 4,
+      "image_id": 40,
+      "file_name": "images/test/test_00039.jpg",
+      "annotated_file": "demo_04_test_00039.jpg",
+      "annotated_path": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\demo\\demo_04_test_00039.jpg",
+      "title": "#4 test_00039：抓取 2 件，异常 1 项",
+      "detections": [
+        {
+          "class": "brick_concrete",
+          "class_zh": "砖砼",
+          "score": 0.7385,
+          "box": [
+            272.2,
+            42.3,
+            354.3,
+            109.4
+          ],
+          "grasp": [
+            317.0,
+            74.0
+          ],
+          "foreground_area": 2273.0,
+          "coverage": 0.4137,
+          "mass_kg": 2.53,
+          "value_cny": 0.0,
+          "robot_target": false,
+          "priority": 99,
+          "bin": "残余料（去骨料线）",
+          "flags": []
+        },
+        {
+          "class": "plastic",
+          "class_zh": "塑料",
+          "score": 0.6594,
+          "box": [
+            195.7,
+            40.8,
+            242.0,
+            114.8
+          ],
+          "grasp": [
+            219.0,
+            75.0
+          ],
+          "foreground_area": 2042.0,
+          "coverage": 0.5999,
+          "mass_kg": 0.449,
+          "value_cny": 717.89,
+          "robot_target": true,
+          "priority": 1,
+          "bin": "塑料仓",
+          "flags": []
+        },
+        {
+          "class": "brick_concrete",
+          "class_zh": "砖砼",
+          "score": 0.4844,
+          "box": [
+            193.0,
+            199.1,
+            353.9,
+            331.5
+          ],
+          "grasp": [
+            270.0,
+            264.0
+          ],
+          "foreground_area": 8676.0,
+          "coverage": 0.4052,
+          "mass_kg": 9.659,
+          "value_cny": 0.0,
+          "robot_target": false,
+          "priority": 99,
+          "bin": "残余料（去骨料线）",
+          "flags": [
+            "超大件"
+          ]
+        },
+        {
+          "class": "wood",
+          "class_zh": "木材",
+          "score": 0.4556,
+          "box": [
+            65.4,
+            62.4,
+            198.4,
+            200.2
+          ],
+          "grasp": [
+            122.0,
+            131.0
+          ],
+          "foreground_area": 11489.0,
+          "coverage": 0.626,
+          "mass_kg": 2.468,
+          "value_cny": 740.5,
+          "robot_target": true,
+          "priority": 2,
+          "bin": "木料仓",
+          "flags": []
+        },
+        {
+          "class": "cardboard",
+          "class_zh": "纸板",
+          "score": 0.4477,
+          "box": [
+            28.2,
+            295.9,
+            97.9,
+            400.3
+          ],
+          "grasp": [
+            66.0,
+            354.0
+          ],
+          "foreground_area": 4176.0,
+          "coverage": 0.5736,
+          "mass_kg": 0.275,
+          "value_cny": 137.64,
+          "robot_target": true,
+          "priority": 3,
+          "bin": "纸板仓",
+          "flags": [
+            "低置信度"
+          ]
+        }
+      ],
+      "schedule": {
+        "picks": [
+          {
+            "pick_id": 1,
+            "execute_at_s": 1.5,
+            "class": "plastic",
+            "class_zh": "塑料",
+            "bin": "塑料仓",
+            "grasp": [
+              219.0,
+              75.0
+            ],
+            "box": [
+              195.7,
+              40.8,
+              242.0,
+              114.8
+            ],
+            "score": 0.6594,
+            "mass_kg": 0.449,
+            "value_cny": 717.89,
+            "priority": 1
+          },
+          {
+            "pick_id": 2,
+            "execute_at_s": 3.0,
+            "class": "wood",
+            "class_zh": "木材",
+            "bin": "木料仓",
+            "grasp": [
+              122.0,
+              131.0
+            ],
+            "box": [
+              65.4,
+              62.4,
+              198.4,
+              200.2
+            ],
+            "score": 0.4556,
+            "mass_kg": 2.468,
+            "value_cny": 740.5,
+            "priority": 2
+          }
+        ],
+        "residual": [
+          {
+            "class": "brick_concrete",
+            "reason": "非机器人目标，随皮带进入后端骨料线",
+            "box": [
+              272.2,
+              42.3,
+              354.3,
+              109.4
+            ],
+            "mass_kg": 2.53
+          },
+          {
+            "class": "brick_concrete",
+            "reason": "非机器人目标，随皮带进入后端骨料线",
+            "box": [
+              193.0,
+              199.1,
+              353.9,
+              331.5
+            ],
+            "mass_kg": 9.659
+          }
+        ],
+        "blocked": [
+          {
+            "class": "cardboard",
+            "reason": "异常目标不直接抓取：低置信度",
+            "flags": [
+              "低置信度"
+            ],
+            "box": [
+              28.2,
+              295.9,
+              97.9,
+              400.3
+            ]
+          }
+        ],
+        "unpicked": [],
+        "summary": {
+          "capacity_picks_per_hour": 2400.0,
+          "cycle_time_s": 1.5,
+          "horizon_seconds": 8.0,
+          "max_picks": 5,
+          "num_candidates": 2,
+          "num_picks": 2,
+          "num_blocked": 1,
+          "num_unpicked": 0,
+          "num_residual": 2,
+          "utilization": 0.4,
+          "picked_mass_kg": 2.917,
+          "picked_value_cny": 1458.39
+        }
+      }
+    },
+    {
+      "index": 5,
+      "image_id": 53,
+      "file_name": "images/test/test_00052.jpg",
+      "annotated_file": "demo_05_test_00052.jpg",
+      "annotated_path": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\demo\\demo_05_test_00052.jpg",
+      "title": "#5 test_00052：抓取 3 件，异常 0 项",
+      "detections": [
+        {
+          "class": "gypsum",
+          "class_zh": "石膏板",
+          "score": 0.5711,
+          "box": [
+            249.6,
+            227.1,
+            380.5,
+            322.5
+          ],
+          "grasp": [
+            298.0,
+            270.0
+          ],
+          "foreground_area": 8979.0,
+          "coverage": 0.7195,
+          "mass_kg": 1.052,
+          "value_cny": -42.09,
+          "robot_target": true,
+          "priority": 4,
+          "bin": "石膏仓",
+          "flags": []
+        },
+        {
+          "class": "brick_concrete",
+          "class_zh": "砖砼",
+          "score": 0.5531,
+          "box": [
+            19.0,
+            257.3,
+            183.7,
+            404.8
+          ],
+          "grasp": [
+            120.0,
+            333.0
+          ],
+          "foreground_area": 15474.0,
+          "coverage": 0.6337,
+          "mass_kg": 17.227,
+          "value_cny": 0.0,
+          "robot_target": false,
+          "priority": 99,
+          "bin": "残余料（去骨料线）",
+          "flags": [
+            "超大件"
+          ]
+        },
+        {
+          "class": "plastic",
+          "class_zh": "塑料",
+          "score": 0.4795,
+          "box": [
+            200.0,
+            89.6,
+            301.5,
+            206.8
+          ],
+          "grasp": [
+            256.0,
+            146.0
+          ],
+          "foreground_area": 6608.0,
+          "coverage": 0.5592,
+          "mass_kg": 1.452,
+          "value_cny": 2323.12,
+          "robot_target": true,
+          "priority": 1,
+          "bin": "塑料仓",
+          "flags": []
+        },
+        {
+          "class": "wood",
+          "class_zh": "木材",
+          "score": 0.4668,
+          "box": [
+            264.7,
+            131.1,
+            389.7,
+            257.3
+          ],
+          "grasp": [
+            331.0,
+            169.0
+          ],
+          "foreground_area": 10225.0,
+          "coverage": 0.6492,
+          "mass_kg": 2.197,
+          "value_cny": 659.03,
+          "robot_target": true,
+          "priority": 2,
+          "bin": "木料仓",
+          "flags": []
+        },
+        {
+          "class": "brick_concrete",
+          "class_zh": "砖砼",
+          "score": 0.3746,
+          "box": [
+            15.5,
+            130.6,
+            184.9,
+            277.1
+          ],
+          "grasp": [
+            98.0,
+            224.0
+          ],
+          "foreground_area": 18467.0,
+          "coverage": 0.7484,
+          "mass_kg": 20.559,
+          "value_cny": 0.0,
+          "robot_target": false,
+          "priority": 99,
+          "bin": "残余料（去骨料线）",
+          "flags": [
+            "低置信度",
+            "超大件"
+          ]
+        }
+      ],
+      "schedule": {
+        "picks": [
+          {
+            "pick_id": 1,
+            "execute_at_s": 1.5,
+            "class": "wood",
+            "class_zh": "木材",
+            "bin": "木料仓",
+            "grasp": [
+              331.0,
+              169.0
+            ],
+            "box": [
+              264.7,
+              131.1,
+              389.7,
+              257.3
+            ],
+            "score": 0.4668,
+            "mass_kg": 2.197,
+            "value_cny": 659.03,
+            "priority": 2
+          },
+          {
+            "pick_id": 2,
+            "execute_at_s": 3.0,
+            "class": "gypsum",
+            "class_zh": "石膏板",
+            "bin": "石膏仓",
+            "grasp": [
+              298.0,
+              270.0
+            ],
+            "box": [
+              249.6,
+              227.1,
+              380.5,
+              322.5
+            ],
+            "score": 0.5711,
+            "mass_kg": 1.052,
+            "value_cny": -42.09,
+            "priority": 4
+          },
+          {
+            "pick_id": 3,
+            "execute_at_s": 4.5,
+            "class": "plastic",
+            "class_zh": "塑料",
+            "bin": "塑料仓",
+            "grasp": [
+              256.0,
+              146.0
+            ],
+            "box": [
+              200.0,
+              89.6,
+              301.5,
+              206.8
+            ],
+            "score": 0.4795,
+            "mass_kg": 1.452,
+            "value_cny": 2323.12,
+            "priority": 1
+          }
+        ],
+        "residual": [
+          {
+            "class": "brick_concrete",
+            "reason": "非机器人目标，随皮带进入后端骨料线",
+            "box": [
+              19.0,
+              257.3,
+              183.7,
+              404.8
+            ],
+            "mass_kg": 17.227
+          },
+          {
+            "class": "brick_concrete",
+            "reason": "非机器人目标，随皮带进入后端骨料线",
+            "box": [
+              15.5,
+              130.6,
+              184.9,
+              277.1
+            ],
+            "mass_kg": 20.559
+          }
+        ],
+        "blocked": [],
+        "unpicked": [],
+        "summary": {
+          "capacity_picks_per_hour": 2400.0,
+          "cycle_time_s": 1.5,
+          "horizon_seconds": 8.0,
+          "max_picks": 5,
+          "num_candidates": 3,
+          "num_picks": 3,
+          "num_blocked": 0,
+          "num_unpicked": 0,
+          "num_residual": 2,
+          "utilization": 0.6,
+          "picked_mass_kg": 4.701,
+          "picked_value_cny": 2940.06
+        }
+      }
+    },
+    {
+      "index": 6,
+      "image_id": 66,
+      "file_name": "images/test/test_00065.jpg",
+      "annotated_file": "demo_06_test_00065.jpg",
+      "annotated_path": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\demo\\demo_06_test_00065.jpg",
+      "title": "#6 test_00065：抓取 3 件，异常 2 项",
+      "detections": [
+        {
+          "class": "wood",
+          "class_zh": "木材",
+          "score": 0.7018,
+          "box": [
+            122.9,
+            32.6,
+            175.5,
+            114.2
+          ],
+          "grasp": [
+            149.0,
+            63.0
+          ],
+          "foreground_area": 2414.0,
+          "coverage": 0.5623,
+          "mass_kg": 0.519,
+          "value_cny": 155.59,
+          "robot_target": true,
+          "priority": 2,
+          "bin": "木料仓",
+          "flags": []
+        },
+        {
+          "class": "wood",
+          "class_zh": "木材",
+          "score": 0.673,
+          "box": [
+            148.4,
+            165.9,
+            259.4,
+            237.8
+          ],
+          "grasp": [
+            193.0,
+            207.0
+          ],
+          "foreground_area": 2114.0,
+          "coverage": 0.2645,
+          "mass_kg": 0.454,
+          "value_cny": 136.25,
+          "robot_target": true,
+          "priority": 2,
+          "bin": "木料仓",
+          "flags": [
+            "遮挡/边界不清"
+          ]
+        },
+        {
+          "class": "cardboard",
+          "class_zh": "纸板",
+          "score": 0.6677,
+          "box": [
+            237.3,
+            61.6,
+            390.2,
+            194.5
+          ],
+          "grasp": [
+            326.0,
+            132.0
+          ],
+          "foreground_area": 10901.0,
+          "coverage": 0.5357,
+          "mass_kg": 0.719,
+          "value_cny": 359.29,
+          "robot_target": true,
+          "priority": 3,
+          "bin": "纸板仓",
+          "flags": [
+            "超大件"
+          ]
+        },
+        {
+          "class": "gypsum",
+          "class_zh": "石膏板",
+          "score": 0.6495,
+          "box": [
+            311.8,
+            287.5,
+            425.3,
+            407.4
+          ],
+          "grasp": [
+            364.0,
+            338.0
+          ],
+          "foreground_area": 7689.0,
+          "coverage": 0.567,
+          "mass_kg": 0.901,
+          "value_cny": -36.04,
+          "robot_target": true,
+          "priority": 4,
+          "bin": "石膏仓",
+          "flags": []
+        },
+        {
+          "class": "brick_concrete",
+          "class_zh": "砖砼",
+          "score": 0.5186,
+          "box": [
+            168.6,
+            21.9,
+            242.7,
+            123.1
+          ],
+          "grasp": [
+            214.0,
+            64.0
+          ],
+          "foreground_area": 2862.0,
+          "coverage": 0.3829,
+          "mass_kg": 3.186,
+          "value_cny": 0.0,
+          "robot_target": false,
+          "priority": 99,
+          "bin": "残余料（去骨料线）",
+          "flags": []
+        },
+        {
+          "class": "plastic",
+          "class_zh": "塑料",
+          "score": 0.3637,
+          "box": [
+            187.1,
+            250.4,
+            258.5,
+            366.0
+          ],
+          "grasp": [
+            226.0,
+            288.0
+          ],
+          "foreground_area": 4420.0,
+          "coverage": 0.5292,
+          "mass_kg": 0.971,
+          "value_cny": 1553.91,
+          "robot_target": true,
+          "priority": 1,
+          "bin": "塑料仓",
+          "flags": [
+            "低置信度"
+          ]
+        }
+      ],
+      "schedule": {
+        "picks": [
+          {
+            "pick_id": 1,
+            "execute_at_s": 1.5,
+            "class": "gypsum",
+            "class_zh": "石膏板",
+            "bin": "石膏仓",
+            "grasp": [
+              364.0,
+              338.0
+            ],
+            "box": [
+              311.8,
+              287.5,
+              425.3,
+              407.4
+            ],
+            "score": 0.6495,
+            "mass_kg": 0.901,
+            "value_cny": -36.04,
+            "priority": 4
+          },
+          {
+            "pick_id": 2,
+            "execute_at_s": 3.0,
+            "class": "wood",
+            "class_zh": "木材",
+            "bin": "木料仓",
+            "grasp": [
+              193.0,
+              207.0
+            ],
+            "box": [
+              148.4,
+              165.9,
+              259.4,
+              237.8
+            ],
+            "score": 0.673,
+            "mass_kg": 0.454,
+            "value_cny": 136.25,
+            "priority": 2
+          },
+          {
+            "pick_id": 3,
+            "execute_at_s": 4.5,
+            "class": "wood",
+            "class_zh": "木材",
+            "bin": "木料仓",
+            "grasp": [
+              149.0,
+              63.0
+            ],
+            "box": [
+              122.9,
+              32.6,
+              175.5,
+              114.2
+            ],
+            "score": 0.7018,
+            "mass_kg": 0.519,
+            "value_cny": 155.59,
+            "priority": 2
+          }
+        ],
+        "residual": [
+          {
+            "class": "brick_concrete",
+            "reason": "非机器人目标，随皮带进入后端骨料线",
+            "box": [
+              168.6,
+              21.9,
+              242.7,
+              123.1
+            ],
+            "mass_kg": 3.186
+          }
+        ],
+        "blocked": [
+          {
+            "class": "cardboard",
+            "reason": "异常目标不直接抓取：超大件",
+            "flags": [
+              "超大件"
+            ],
+            "box": [
+              237.3,
+              61.6,
+              390.2,
+              194.5
+            ]
+          },
+          {
+            "class": "plastic",
+            "reason": "异常目标不直接抓取：低置信度",
+            "flags": [
+              "低置信度"
+            ],
+            "box": [
+              187.1,
+              250.4,
+              258.5,
+              366.0
+            ]
+          }
+        ],
+        "unpicked": [],
+        "summary": {
+          "capacity_picks_per_hour": 2400.0,
+          "cycle_time_s": 1.5,
+          "horizon_seconds": 8.0,
+          "max_picks": 5,
+          "num_candidates": 3,
+          "num_picks": 3,
+          "num_blocked": 2,
+          "num_unpicked": 0,
+          "num_residual": 1,
+          "utilization": 0.6,
+          "picked_mass_kg": 1.874,
+          "picked_value_cny": 255.8
+        }
+      }
+    }
+  ],
+  "sheet_path": "C:\\Users\\ccbhx\\Desktop\\infra\\outputs\\demo\\demo_sheet.jpg"
+}

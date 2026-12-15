@@ -1,0 +1,14 @@
+[train] 样本: train=400, val=80 | 参数量: 0.537M | 输入: 320x320 | epochs=24 batch=8
+[train] 每个 epoch 50 步，共 1200 步，设备 CPU
+  epoch   1/24 | train loss 2.5393 (cls 0.5572, reg 0.6516, ctr 0.6789, pos 1286.8) | val loss 1.7258 | lr 2.00e-03 | 73.3s *
+  epoch   2/24 | train loss 1.6111 (cls 0.1909, reg 0.4072, ctr 0.6058, pos 1286.8) | val loss 1.5929 | lr 1.99e-03 | 57.6s *
+  epoch   3/24 | train loss 1.4288 (cls 0.1248, reg 0.3542, ctr 0.5957, pos 1286.8) | val loss 1.5439 | lr 1.96e-03 | 42.9s *
+  epoch   4/24 | train loss 1.3844 (cls 0.1127, reg 0.3400, ctr 0.5917, pos 1286.8) | val loss 1.4478 | lr 1.92e-03 | 45.3s *
+  epoch   5/24 | train loss 1.3313 (cls 0.1058, reg 0.3186, ctr 0.5884, pos 1286.8) | val loss 1.5432 | lr 1.86e-03 | 46.4s
+  epoch   6/24 | train loss 1.3236 (cls 0.1012, reg 0.3176, ctr 0.5872, pos 1286.8) | val loss 1.5744 | lr 1.78e-03 | 45.5s
+  epoch   7/24 | train loss 1.2748 (cls 0.0954, reg 0.2973, ctr 0.5848, pos 1286.8) | val loss 1.3706 | lr 1.69e-03 | 45.4s *
+  epoch   8/24 | train loss 1.2380 (cls 0.0893, reg 0.2827, ctr 0.5834, pos 1286.8) | val loss 1.3521 | lr 1.59e-03 | 46.3s *
+  epoch   9/24 | train loss 1.2094 (cls 0.0839, reg 0.2718, ctr 0.5818, pos 1286.8) | val loss 1.3265 | lr 1.47e-03 | 42.8s *
+  epoch  10/24 | train loss 1.1842 (cls 0.0799, reg 0.2618, ctr 0.5807, pos 1286.8) | val loss 1.3140 | lr 1.35e-03 | 44.4s *
+  epoch  11/24 | train loss 1.1706 (cls 0.0763, reg 0.2572, ctr 0.5798, pos 1286.8) | val loss 1.2755 | lr 1.22e-03 | 44.0s *
+  epoch  12/24 | train loss 1.1445 (cls 0.0737, reg 0.2461, ctr 0.5786, pos 1286.8) | val loss 1.2684 | lr 1.09e-03 | 42.2s *
